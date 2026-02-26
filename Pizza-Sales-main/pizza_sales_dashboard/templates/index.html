@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Pizza Sales Dashboard</title>
+<link rel="stylesheet" href="/static/style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+<div class="container">
+  <h1>🍕 Pizza Sales Dashboard</h1>
+
+  <div>
+    <label>Filter:</label>
+    <select id="filter">
+      <option value="all">All</option>
+      <option value="daily">Daily</option>
+      <option value="weekly">Weekly</option>
+      <option value="monthly">Monthly</option>
+    </select>
+    <button onclick="updateDashboard()">Apply</button>
+  </div>
+
+  <div class="cards">
+    <div class="card">Total Orders: <span id="orders">...</span></div>
+    <div class="card">Total Revenue: ₹<span id="revenue">...</span></div>
+    <div class="card">Highest Pizza: <span id="highest">...</span></div>
+    <div class="card">Most Common Size: <span id="common">...</span></div>
+  </div>
+
+  <canvas id="topPizzasChart" width="400" height="200"></canvas>
+</div>
+<script src="/static/script.js"></script>
+</body>
+</html>
